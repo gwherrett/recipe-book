@@ -1,8 +1,9 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**345 recipes**
+**346 recipes**
 
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
+- [Spiced Rye](recipes/spiced-rye.md)
 - [Blue Cheese Dressing](recipes/blue-cheese-dressing.md)
 - [Lobster Busara](recipes/lobster-busara.md)
 - [Beef Cheek and Pumpkin Massaman Curry](recipes/beef-cheek-and-pumpkin-massaman-curry.md)
