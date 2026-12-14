@@ -205,6 +205,7 @@
 - [Lamb Shawarma (Rotisserie)](recipes/lamb-shawarma-rotisserie.md)
 - [Lamb Shoulder Tacos (Cordero Guisado)](recipes/lamb-shoulder-tacos-cordero-guisado.md)
 - [Lamb, Lentil & Date Syrup Stew](recipes/lamb-lentil-and-date-syrup-stew.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Leg of Lamb with Balsamic Sauce](recipes/leg-of-lamb-with-balsamic-sauce.md)
 - [Lemon Risotto with Summer Squash](recipes/lemon-risotto-with-summer-squash.md)
 - [Lo Bak Go (Turnip Cake)](recipes/lo-bak-go-turnip-cake.md)
