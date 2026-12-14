@@ -384,6 +384,7 @@
 - [Shrimp Bisque](recipes/shrimp-bisque.md)
 - [Sweet Potato and Peanut Soup (African)](recipes/sweet-potato-and-peanut-soup-african.md)
 - [Tom Yum Goong (Hot & Sour Shrimp Soup)](recipes/tom-yum-goong-hot-and-sour-shrimp-soup.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Winter Melon Soup (Cantonese)](recipes/winter-melon-soup-cantonese.md)
 - [Yellow Lentil & Chicken Soup](recipes/yellow-lentil-and-chicken-soup.md)
 

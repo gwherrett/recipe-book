@@ -23,6 +23,8 @@ An easy potato-leek soup that takes no shortcuts. Leeks are sweated slowly in bu
 
 - 2 tablespoons unsalted butter
 - 2 large leeks, white and pale green parts only, rinsed and roughly chopped
+- 2 medium carrots, peeled and roughly chopped
+- 2 celery ribs, roughly chopped
 - 1 quart homemade or store-bought low-sodium chicken stock
 - 2 medium russet potatoes, peeled and cut into quarters (about ¾ pound)
 - 1 bay leaf
@@ -37,7 +39,7 @@ An easy potato-leek soup that takes no shortcuts. Leeks are sweated slowly in bu
 
 ## Directions
 
-1. **Sweat the leeks:** Heat butter in a large saucepan or Dutch oven over medium heat until melted. Add leeks, reduce heat to low, and cook, stirring frequently, until very soft but not browned, 10 to 15 minutes.
+1. **Sweat the vegetables:** Heat butter in a large saucepan or Dutch oven over medium heat until melted. Add leeks, carrots, and celery, reduce heat to low, and cook, stirring frequently, until very soft but not browned, 10 to 15 minutes.
 
 2. **Simmer the potatoes:** Add stock, potatoes, and bay leaf, and season lightly with salt and pepper. Bring to a boil over high heat, reduce to a gentle simmer, cover, and cook until potatoes are fall-apart tender, about 15 minutes.
 
@@ -66,6 +68,7 @@ An easy potato-leek soup that takes no shortcuts. Leeks are sweated slowly in bu
 ## Notes
 
 - For best results, follow instructions using a ricer. Blender soup will still taste good, but will have a slightly gluier consistency.
+- **Carrots and celery:** Added to the original recipe. They make the soup a little sweeter and more savoury, and give it a slightly golden colour rather than pale white. Chop them roughly since everything gets blended.
 - **Lighter version:** Adapted from the original, which uses 1 cup buttermilk and ½ cup heavy cream. Milk replaces the cream's volume, and yogurt brings back some of its body. Greek yogurt gives the creamiest result. Because there's no cream to stabilize the dairy, the buttermilk and yogurt go in off the heat.
 
 ---

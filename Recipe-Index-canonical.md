@@ -64,6 +64,7 @@
 - [Potatoes (Crispy Roast with Rosemary and Za'atar)](recipes/potatoes-crispy-roast-with-rosemary-and-zaatar.md)
 - [Potatoes (Vinegar-Roasted with Herbs)](recipes/potatoes-vinegar-roasted-with-herbs.md)
 - [Steak Tips (Stout-Marinated)](recipes/steak-tips-stout-marinated.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Yorkshire Pudding](recipes/yorkshire-pudding.md)
 
 ## Cantonese
