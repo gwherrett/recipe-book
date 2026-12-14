@@ -2,6 +2,7 @@
 
 **346 recipes**
 
+- [Potato-Leek Soup](recipes/potato-leek-soup.md)
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Spiced Rye](recipes/spiced-rye.md)
 - [Blue Cheese Dressing](recipes/blue-cheese-dressing.md)
@@ -31,7 +32,6 @@
 - [Mango Syrup](recipes/mango-syrup.md)
 - [Pita Crisp–Crusted Chicken (Classic Herb Mix)](recipes/pita-crisp-crusted-chicken.md)
 - [Tabil (Tunisian Spice Mix)](recipes/tabil-spice-mix.md)
-- [Potato-Leek Soup](recipes/potato-leek-soup.md)
 - [Goose (Smoked with Rotisserie)](recipes/goose-smoked-with-rotisserie.md)
 - [Apple Tarts (Mini Phyllo, Par-Bake Method)](recipes/apple-tarts-mini-phyllo-par-bake-method.md)
 - [Apples (Butter Brown Sugar)](recipes/apples-butter-brown-sugar.md)
