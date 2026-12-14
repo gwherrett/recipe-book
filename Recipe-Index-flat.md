@@ -1,7 +1,8 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**345 recipes**
+**346 recipes**
 
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Blue Cheese Dressing](recipes/blue-cheese-dressing.md)
 - [Lobster Busara](recipes/lobster-busara.md)
 - [Beef Cheek and Pumpkin Massaman Curry](recipes/beef-cheek-and-pumpkin-massaman-curry.md)
