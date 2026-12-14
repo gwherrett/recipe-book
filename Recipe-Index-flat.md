@@ -1,7 +1,8 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**346 recipes**
+**347 recipes**
 
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Spiced Rye](recipes/spiced-rye.md)
 - [Blue Cheese Dressing](recipes/blue-cheese-dressing.md)
