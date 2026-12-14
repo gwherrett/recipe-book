@@ -1,7 +1,8 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**346 recipes**
+**347 recipes**
 
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Potato-Leek Soup](recipes/potato-leek-soup.md)
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Spiced Rye](recipes/spiced-rye.md)
