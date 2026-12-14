@@ -145,6 +145,7 @@
 - [Turkey Chili (Guajillo & Smoked Paprika)](recipes/turkey-chili-guajillo-and-smoked-paprika.md)
 - [Turkey Salad with Preserved Lemon](recipes/turkey-salad-with-preserved-lemon.md)
 - [Tzatziki](recipes/tzatziki.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Zhoug (Green Chili Sauce)](recipes/zhoug-green-chili-sauce.md)
 
 ## 3 – Manage portion size       (Balanced but energy-dense; watch servings)
