@@ -268,6 +268,7 @@
 - [Duck Breasts with Pomegranate Barberry Sauce](recipes/duck-breasts-with-pomegranate-barberry-sauce.md)
 - [Green Cabbage Slaw (Fattoush-Style)](recipes/green-cabbage-slaw-fattoush-style.md)
 - [Lamb Shawarma (Rotisserie)](recipes/lamb-shawarma-rotisserie.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Rice (Aromatic)](recipes/rice-aromatic.md)
 - [Toum (Lebanese Garlic Sauce)](recipes/toum-lebanese-garlic-sauce.md)
 - [Turkish Salad](recipes/turkish-salad.md)

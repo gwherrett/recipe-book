@@ -164,6 +164,7 @@
 - [Lamb Stew Rendang](recipes/lamb-stew-rendang.md)
 - [Lamb, Lentil & Date Syrup Stew](recipes/lamb-lentil-and-date-syrup-stew.md)
 - [Larb Gai (Thai Chicken Lettuce Wraps)](recipes/larb-gai-thai-chicken-lettuce-wraps.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Leg of Lamb with Balsamic Sauce](recipes/leg-of-lamb-with-balsamic-sauce.md)
 - [Litti Chokha](recipes/litti-chokha.md)
 - [Lobster (Claypot, Maenam)](recipes/lobster-claypot-maenam.md)
