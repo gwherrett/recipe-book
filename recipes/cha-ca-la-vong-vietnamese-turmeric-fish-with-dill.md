@@ -45,7 +45,7 @@ A famous Hanoi specialty featuring turmeric-marinated fish served with fresh dil
 - Roasted peanuts, chopped  
 - Fresh herbs (cilantro, mint, Thai basil)  
 - Lime wedges  
-- Nuoc cham (Vietnamese dipping sauce)
+- Nuoc cham (Vietnamese dipping sauce) — see Vermicelli Noodle Bowls recipe
 
 ---
 
