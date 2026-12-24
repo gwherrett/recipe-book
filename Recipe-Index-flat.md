@@ -2,10 +2,10 @@
 
 **348 recipes**
 
+- [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Potato-Leek Soup](recipes/potato-leek-soup.md)
-- [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Spiced Rye](recipes/spiced-rye.md)
 - [Blue Cheese Dressing](recipes/blue-cheese-dressing.md)
 - [Lobster Busara](recipes/lobster-busara.md)
