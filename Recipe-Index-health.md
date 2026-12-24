@@ -145,6 +145,7 @@
 - [Turkey Chili (Guajillo & Smoked Paprika)](recipes/turkey-chili-guajillo-and-smoked-paprika.md)
 - [Turkey Salad with Preserved Lemon](recipes/turkey-salad-with-preserved-lemon.md)
 - [Tzatziki](recipes/tzatziki.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Zhoug (Green Chili Sauce)](recipes/zhoug-green-chili-sauce.md)
 
 ## 3 – Manage portion size       (Balanced but energy-dense; watch servings)
@@ -205,6 +206,7 @@
 - [Lamb Shawarma (Rotisserie)](recipes/lamb-shawarma-rotisserie.md)
 - [Lamb Shoulder Tacos (Cordero Guisado)](recipes/lamb-shoulder-tacos-cordero-guisado.md)
 - [Lamb, Lentil & Date Syrup Stew](recipes/lamb-lentil-and-date-syrup-stew.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Leg of Lamb with Balsamic Sauce](recipes/leg-of-lamb-with-balsamic-sauce.md)
 - [Lemon Risotto with Summer Squash](recipes/lemon-risotto-with-summer-squash.md)
 - [Lo Bak Go (Turnip Cake)](recipes/lo-bak-go-turnip-cake.md)
@@ -365,6 +367,7 @@
 - [Pie Crust](recipes/pie-crust.md)
 - [Sherry Cake](recipes/sherry-cake.md)
 - [Spiced Rum](recipes/spiced-rum.md)
+- [Spiced Rye](recipes/spiced-rye.md)
 - [Sugar Cookies](recipes/sugar-cookies.md)
 - [Tiramisu](recipes/tiramisu.md)
 

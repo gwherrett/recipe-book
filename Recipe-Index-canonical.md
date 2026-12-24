@@ -64,6 +64,7 @@
 - [Potatoes (Crispy Roast with Rosemary and Za'atar)](recipes/potatoes-crispy-roast-with-rosemary-and-zaatar.md)
 - [Potatoes (Vinegar-Roasted with Herbs)](recipes/potatoes-vinegar-roasted-with-herbs.md)
 - [Steak Tips (Stout-Marinated)](recipes/steak-tips-stout-marinated.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Yorkshire Pudding](recipes/yorkshire-pudding.md)
 
 ## Cantonese
@@ -267,6 +268,7 @@
 - [Duck Breasts with Pomegranate Barberry Sauce](recipes/duck-breasts-with-pomegranate-barberry-sauce.md)
 - [Green Cabbage Slaw (Fattoush-Style)](recipes/green-cabbage-slaw-fattoush-style.md)
 - [Lamb Shawarma (Rotisserie)](recipes/lamb-shawarma-rotisserie.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Rice (Aromatic)](recipes/rice-aromatic.md)
 - [Toum (Lebanese Garlic Sauce)](recipes/toum-lebanese-garlic-sauce.md)
 - [Turkish Salad](recipes/turkish-salad.md)
@@ -341,6 +343,7 @@
 - [Salmon With Dijon Brown Sugar](recipes/salmon-with-dijon-brown-sugar.md)
 - [Sherry Cake](recipes/sherry-cake.md)
 - [Shrimp Cocktail Sauce](recipes/shrimp-cocktail-sauce.md)
+- [Spiced Rye](recipes/spiced-rye.md)
 - [Spinach (Creamed)](recipes/spinach-creamed.md)
 - [Spot Prawns with Garlic and Chile](recipes/spot-prawns-with-garlic-and-chile.md)
 - [Sugar Cookies](recipes/sugar-cookies.md)

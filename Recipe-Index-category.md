@@ -100,6 +100,7 @@
 - [Limoncello](recipes/limoncello.md)
 - [Simple Syrup](recipes/simple-syrup.md)
 - [Spiced Rum](recipes/spiced-rum.md)
+- [Spiced Rye](recipes/spiced-rye.md)
 
 ## Mains
 
@@ -163,6 +164,7 @@
 - [Lamb Stew Rendang](recipes/lamb-stew-rendang.md)
 - [Lamb, Lentil & Date Syrup Stew](recipes/lamb-lentil-and-date-syrup-stew.md)
 - [Larb Gai (Thai Chicken Lettuce Wraps)](recipes/larb-gai-thai-chicken-lettuce-wraps.md)
+- [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Leg of Lamb with Balsamic Sauce](recipes/leg-of-lamb-with-balsamic-sauce.md)
 - [Litti Chokha](recipes/litti-chokha.md)
 - [Lobster (Claypot, Maenam)](recipes/lobster-claypot-maenam.md)
@@ -382,6 +384,7 @@
 - [Shrimp Bisque](recipes/shrimp-bisque.md)
 - [Sweet Potato and Peanut Soup (African)](recipes/sweet-potato-and-peanut-soup-african.md)
 - [Tom Yum Goong (Hot & Sour Shrimp Soup)](recipes/tom-yum-goong-hot-and-sour-shrimp-soup.md)
+- [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Winter Melon Soup (Cantonese)](recipes/winter-melon-soup-cantonese.md)
 - [Yellow Lentil & Chicken Soup](recipes/yellow-lentil-and-chicken-soup.md)
 
