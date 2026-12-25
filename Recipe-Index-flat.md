@@ -1,9 +1,8 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**350 recipes**
+**349 recipes**
 
 - [Oyster Motoyaki](recipes/oyster-motoyaki.md)
-- [Oysters with Miso Mayo (Grilled)](recipes/oysters-miso-mayo-grilled.md)
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)
 - [Veg Soup (Leek, Carrot and Celery)](recipes/veg-soup-leek-carrot-and-celery.md)
 - [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
