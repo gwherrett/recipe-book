@@ -202,6 +202,8 @@
 - [Lamb Curry (Japanese)](recipes/lamb-curry-japanese.md)
 - [Miso Marinade for Sablefish](recipes/miso-marinade-for-sablefish.md)
 - [Mochi (Ice Cream Filling)](recipes/mochi-ice-cream-filling.md)
+- [Oyster Motoyaki](recipes/oyster-motoyaki.md)
+- [Oysters with Miso Mayo (Grilled)](recipes/oysters-miso-mayo-grilled.md)
 - [Rockfish Teriyaki](recipes/rockfish-teriyaki.md)
 - [Saba No Miso-ni](recipes/saba-no-miso-ni.md)
 - [Salmon (Japanese-Glazed Cedar Plank)](recipes/salmon-japanese-glazed-cedar-plank.md)
