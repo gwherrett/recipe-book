@@ -221,6 +221,7 @@
 - [Mussels in White Wine](recipes/mussels-in-white-wine.md)
 - [Naan for Breadmaker](recipes/naan-for-breadmaker.md)
 - [Osso Buco](recipes/osso-buco.md)
+- [Oysters with Miso Mayo (Grilled)](recipes/oysters-miso-mayo-grilled.md)
 - [Pad Krapow Moo Sap (Thai Basil Pork Stir-Fry)](recipes/pad-krapow-moo-sap-thai-basil-pork-stir-fry.md)
 - [Pad Thai](recipes/pad-thai.md)
 - [Palak Paneer](recipes/palak-paneer.md)
