@@ -327,6 +327,7 @@
 - [New York Strip Loin with Pepper Marinade](recipes/new-york-strip-loin-with-pepper-marinade.md)
 - [Nuts (Suya-Spiced)](recipes/nuts-suya-spiced.md)
 - [Oxtail Stew (Jamaican)](recipes/oxtail-stew-jamaican.md)
+- [Oyster Motoyaki](recipes/oyster-motoyaki.md)
 - [Pecan Pie](recipes/pecan-pie.md)
 - [Pesto–Ricotta Dip](recipes/pesto-ricotta-dip.md)
 - [Phyllo Pastry Shells (Muffin Tin Method)](recipes/phyllo-pastry-shells-muffin-tin-method.md)

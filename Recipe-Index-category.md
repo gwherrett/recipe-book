@@ -26,6 +26,7 @@
 - [Horseradish Corn Cheese Melt](recipes/horseradish-corn-cheese-melt.md)
 - [Lamb, Ale & Parsnip Pies (Mini)](recipes/lamb-ale-and-parsnip-pies-mini.md)
 - [Lo Bak Go (Turnip Cake)](recipes/lo-bak-go-turnip-cake.md)
+- [Oyster Motoyaki](recipes/oyster-motoyaki.md)
 - [Oysters with Miso Mayo (Grilled)](recipes/oysters-miso-mayo-grilled.md)
 - [Pesto–Ricotta Dip](recipes/pesto-ricotta-dip.md)
 - [Pickled Salmon](recipes/pickled-salmon.md)
