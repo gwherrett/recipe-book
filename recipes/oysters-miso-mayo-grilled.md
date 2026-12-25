@@ -31,7 +31,6 @@ Shucked oysters topped with miso mayonnaise and cheese, then toasted until golde
 - 1 tbsp miso
 - 1 tbsp mayonnaise
 - 1 tbsp mirin
-- 1 tsp lemon juice
 - Pinch of ichimi togarashi (red pepper flakes)
 
 ---
@@ -55,4 +54,3 @@ Shucked oysters topped with miso mayonnaise and cheese, then toasted until golde
 - Toaster ovens vary, so watch the dish and adjust the time. The original used 1000 W, 230°C.
 - Leave out the red pepper flakes if you prefer it mild.
 - Eat the same day.
-- The lemon juice is our addition, not part of the Kurashiru original.
