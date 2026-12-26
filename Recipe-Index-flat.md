@@ -1,7 +1,8 @@
 # Recipe Index (Flat — Most Recently Updated)
 
-**349 recipes**
+**350 recipes**
 
+- [St-Hubert-Style BBQ Sauce (Pan Drippings)](recipes/st-hubert-style-bbq-sauce.md)
 - [Leg of Lamb (Pomegranate Glazed)](recipes/leg-of-lamb-pomegranate-glazed.md)
 - [Oyster Motoyaki](recipes/oyster-motoyaki.md)
 - [Cha Ca La Vong (Vietnamese Turmeric Fish with Dill)](recipes/cha-ca-la-vong-vietnamese-turmeric-fish-with-dill.md)

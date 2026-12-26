@@ -347,6 +347,7 @@
 - [Spiced Rye](recipes/spiced-rye.md)
 - [Spinach (Creamed)](recipes/spinach-creamed.md)
 - [Spot Prawns with Garlic and Chile](recipes/spot-prawns-with-garlic-and-chile.md)
+- [St-Hubert-Style BBQ Sauce (Pan Drippings)](recipes/st-hubert-style-bbq-sauce.md)
 - [Sugar Cookies](recipes/sugar-cookies.md)
 - [Sweet Potato Blinis](recipes/sweet-potato-blinis.md)
 - [Tuna Burger](recipes/tuna-burger.md)

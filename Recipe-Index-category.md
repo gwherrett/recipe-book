@@ -349,6 +349,7 @@
 - [Salsa Roja](recipes/salsa-roja.md)
 - [Salt, Pepper, and Lime Dipping Sauce (Muối Tiêu Chanh)](recipes/salt-pepper-and-lime-dipping-sauce-muoi-tieu-chanh.md)
 - [Shrimp Cocktail Sauce](recipes/shrimp-cocktail-sauce.md)
+- [St-Hubert-Style BBQ Sauce (Pan Drippings)](recipes/st-hubert-style-bbq-sauce.md)
 - [Tapénade](recipes/tapenade.md)
 - [Tomatillo Salsa (Roasted)](recipes/tomatillo-salsa-roasted.md)
 - [Toum (Lebanese Garlic Sauce)](recipes/toum-lebanese-garlic-sauce.md)
