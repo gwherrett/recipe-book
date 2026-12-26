@@ -33,7 +33,7 @@ A tangy, roux-thickened dipping sauce for roast poultry, made with the pan dripp
 
 ## Method
 
-1. **Separate the drippings:** Pour the drippings into a measuring cup. Spoon off the fat, keeping 1 tbsp.
+1. **Separate the drippings:** Pour the drippings into a measuring cup. Spoon off the fat, keeping 2 tbsp.
 2. **Deglaze:** Add the stock to the hot roasting pan and scrape up the browned bits.
 3. **Measure:** Combine the stock and defatted drippings in a saucepan and add water to make 1½ cups.
 4. **Make the roux:** In a clean saucepan, heat the reserved fat over medium heat, add the flour and whisk about 3 minutes until light brown.
