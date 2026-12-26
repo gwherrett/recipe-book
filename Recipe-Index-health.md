@@ -250,6 +250,7 @@
 - [Shrimp Bisque](recipes/shrimp-bisque.md)
 - [Spaetzle](recipes/spaetzle.md)
 - [Spaghetti Sauce](recipes/spaghetti-sauce.md)
+- [St-Hubert-Style BBQ Sauce (Pan Drippings)](recipes/st-hubert-style-bbq-sauce.md)
 - [Steak Tips (Stout-Marinated)](recipes/steak-tips-stout-marinated.md)
 - [Sweet Potato Blinis](recipes/sweet-potato-blinis.md)
 - [Tapénade](recipes/tapenade.md)
